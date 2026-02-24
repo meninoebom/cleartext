@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cleartext — A Cryptography Puzzle Game</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Top bar -->
+    <header id="top-bar">
+      <div class="logo">Cleartext</div>
+      <nav id="chapter-nav"></nav>
+      <button id="glossary-toggle" title="Glossary">Glossary</button>
+    </header>
+
+    <!-- Main layout: split pane -->
+    <main id="workbench">
+      <!-- Left pane: narrative + scenario -->
+      <section id="narrative-pane">
+        <div id="chapter-title"></div>
+        <div id="threat-banner"></div>
+        <div id="narrative-text"></div>
+        <div id="puzzle-instructions"></div>
+        <div id="puzzle-controls"></div>
+      </section>
+
+      <!-- Resize handle -->
+      <div id="pane-divider"></div>
+
+      <!-- Right pane: interactive workspace -->
+      <section id="workspace-pane">
+        <div id="workspace-area"></div>
+        <div id="feedback-area"></div>
+      </section>
+    </main>
+
+    <!-- Bottom bar: toolkit -->
+    <footer id="toolkit-bar">
+      <div id="keyring" class="toolkit-section">
+        <span class="toolkit-label">Keyring</span>
+        <div id="keyring-items"></div>
+      </div>
+      <div id="tools" class="toolkit-section">
+        <span class="toolkit-label">Tools</span>
+        <div id="tool-items"></div>
+      </div>
+    </footer>
+
+    <!-- Glossary sidebar (hidden by default) -->
+    <aside id="glossary-panel" class="hidden">
+      <div class="glossary-header">
+        <h2>Glossary</h2>
+        <button id="glossary-close">&times;</button>
+      </div>
+      <div id="glossary-entries"></div>
+    </aside>
+
+    <!-- Modal overlay for adversary rounds, capstones -->
+    <div id="modal-overlay" class="hidden">
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
